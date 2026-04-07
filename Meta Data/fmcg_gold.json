@@ -1,0 +1,218 @@
+{
+  "fmcg.gold.dim_customers": [
+    {
+      "column": "customer_code",
+      "type": "STRING",
+      "description": null
+    },
+    {
+      "column": "customer",
+      "type": "STRING",
+      "description": null
+    },
+    {
+      "column": "market",
+      "type": "STRING",
+      "description": null
+    },
+    {
+      "column": "platform",
+      "type": "STRING",
+      "description": null
+    },
+    {
+      "column": "channel",
+      "type": "STRING",
+      "description": null
+    }
+  ],
+  "fmcg.gold.dim_date": [
+    {
+      "column": "month_start_date",
+      "type": "DATE",
+      "description": null
+    },
+    {
+      "column": "date_key",
+      "type": "INT",
+      "description": null
+    },
+    {
+      "column": "year",
+      "type": "INT",
+      "description": null
+    },
+    {
+      "column": "month_name",
+      "type": "STRING",
+      "description": null
+    },
+    {
+      "column": "month_short_name",
+      "type": "STRING",
+      "description": null
+    },
+    {
+      "column": "quarter",
+      "type": "STRING",
+      "description": null
+    },
+    {
+      "column": "year_quarter",
+      "type": "STRING",
+      "description": null
+    }
+  ],
+  "fmcg.gold.dim_gross_price": [
+    {
+      "column": "product_code",
+      "type": "STRING",
+      "description": null
+    },
+    {
+      "column": "price_inr",
+      "type": "LONG",
+      "description": null
+    },
+    {
+      "column": "year",
+      "type": "LONG",
+      "description": null
+    }
+  ],
+  "fmcg.gold.dim_products": [
+    {
+      "column": "product_code",
+      "type": "STRING",
+      "description": null
+    },
+    {
+      "column": "division",
+      "type": "STRING",
+      "description": null
+    },
+    {
+      "column": "category",
+      "type": "STRING",
+      "description": null
+    },
+    {
+      "column": "product",
+      "type": "STRING",
+      "description": null
+    },
+    {
+      "column": "variant",
+      "type": "STRING",
+      "description": null
+    }
+  ],
+  "fmcg.gold.fact_orders": [
+    {
+      "column": "date",
+      "type": "DATE",
+      "description": null
+    },
+    {
+      "column": "product_code",
+      "type": "STRING",
+      "description": null
+    },
+    {
+      "column": "customer_code",
+      "type": "STRING",
+      "description": null
+    },
+    {
+      "column": "sold_quantity",
+      "type": "LONG",
+      "description": null
+    }
+  ],
+  "fmcg.gold.sb_dim_customers": [
+    {
+      "column": "customer_id",
+      "type": "STRING",
+      "description": null
+    },
+    {
+      "column": "customer_name",
+      "type": "STRING",
+      "description": null
+    },
+    {
+      "column": "city",
+      "type": "STRING",
+      "description": null
+    },
+    {
+      "column": "customer",
+      "type": "STRING",
+      "description": null
+    },
+    {
+      "column": "market",
+      "type": "STRING",
+      "description": null
+    },
+    {
+      "column": "platform",
+      "type": "STRING",
+      "description": null
+    },
+    {
+      "column": "channel",
+      "type": "STRING",
+      "description": null
+    }
+  ],
+  "fmcg.gold.sb_dim_gross_price": [
+    {
+      "column": "product_code",
+      "type": "STRING",
+      "description": null
+    },
+    {
+      "column": "month",
+      "type": "DATE",
+      "description": null
+    },
+    {
+      "column": "gross_price",
+      "type": "DOUBLE",
+      "description": null
+    }
+  ],
+  "fmcg.gold.sb_dim_products": [
+    {
+      "column": "product_code",
+      "type": "STRING",
+      "description": null
+    },
+    {
+      "column": "product_id",
+      "type": "STRING",
+      "description": null
+    },
+    {
+      "column": "division",
+      "type": "STRING",
+      "description": null
+    },
+    {
+      "column": "category",
+      "type": "STRING",
+      "description": null
+    },
+    {
+      "column": "product",
+      "type": "STRING",
+      "description": null
+    },
+    {
+      "column": "variant",
+      "type": "STRING",
+      "description": null
+    }
+  ]
+}

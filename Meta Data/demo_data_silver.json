@@ -1,0 +1,177 @@
+{
+  "demo_data.silver.customer_synthtic_2": [
+    {
+      "column": "customer_id",
+      "type": "LONG",
+      "description": null
+    },
+    {
+      "column": "customer_name",
+      "type": "STRING",
+      "description": null
+    },
+    {
+      "column": "phone_number",
+      "type": "STRING",
+      "description": null
+    },
+    {
+      "column": "group",
+      "type": "STRING",
+      "description": null
+    },
+    {
+      "column": "territory_manager_id",
+      "type": "LONG",
+      "description": null
+    },
+    {
+      "column": "status",
+      "type": "STRING",
+      "description": null
+    },
+    {
+      "column": "territory",
+      "type": "STRING",
+      "description": null
+    }
+  ],
+  "demo_data.silver.distributor_synthetic_1": [
+    {
+      "column": "distributor_key",
+      "type": "LONG",
+      "description": null
+    },
+    {
+      "column": "distributor_source_id",
+      "type": "STRING",
+      "description": null
+    },
+    {
+      "column": "territory_manager_id",
+      "type": "LONG",
+      "description": null
+    },
+    {
+      "column": "territory_manager_name",
+      "type": "STRING",
+      "description": null
+    },
+    {
+      "column": "branch",
+      "type": "STRING",
+      "description": null
+    },
+    {
+      "column": "region",
+      "type": "STRING",
+      "description": null
+    }
+  ],
+  "demo_data.silver.fact_order_synthetic_1": [
+    {
+      "column": "customer_id",
+      "type": "LONG",
+      "description": null
+    },
+    {
+      "column": "order_date",
+      "type": "STRING",
+      "description": null
+    },
+    {
+      "column": "material_number",
+      "type": "STRING",
+      "description": null
+    },
+    {
+      "column": "qty_sold",
+      "type": "LONG",
+      "description": null
+    },
+    {
+      "column": "source_id",
+      "type": "STRING",
+      "description": null
+    },
+    {
+      "column": "order_number",
+      "type": "LONG",
+      "description": null
+    },
+    {
+      "column": "invoice_number",
+      "type": "LONG",
+      "description": null
+    },
+    {
+      "column": "sales",
+      "type": "LONG",
+      "description": null
+    },
+    {
+      "column": "master_key",
+      "type": "STRING",
+      "description": null
+    },
+    {
+      "column": "insert_date",
+      "type": "STRING",
+      "description": null
+    },
+    {
+      "column": "last_update_date",
+      "type": "STRING",
+      "description": null
+    }
+  ],
+  "demo_data.silver.patterson_manager_synthetic_1": [
+    {
+      "column": "territory_manager_id",
+      "type": "LONG",
+      "description": null
+    },
+    {
+      "column": "territory_manager_name",
+      "type": "STRING",
+      "description": null
+    },
+    {
+      "column": "branch",
+      "type": "STRING",
+      "description": null
+    },
+    {
+      "column": "region",
+      "type": "STRING",
+      "description": null
+    },
+    {
+      "column": "branch_manager",
+      "type": "STRING",
+      "description": null
+    },
+    {
+      "column": "distributor_name",
+      "type": "STRING",
+      "description": null
+    }
+  ],
+  "demo_data.silver.phibro_rep_synthetic_1": [
+    {
+      "column": "phibro_rep_region",
+      "type": "STRING",
+      "description": null
+    },
+    {
+      "column": "territory",
+      "type": "STRING",
+      "description": null
+    },
+    {
+      "column": "phibro_rep_name",
+      "type": "STRING",
+      "description": null
+    }
+  ]
+}
